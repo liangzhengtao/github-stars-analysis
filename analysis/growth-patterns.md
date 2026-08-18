@@ -245,7 +245,7 @@ No single corporate sponsor.
 
 #### Developer Experience Factors (25% of variance)
 5. **Time to first success** — Under 5 minutes is ideal
-6. **Documentation quality** — Clear, comprehensive, searchable
+6. **Documentation quality** — Clear, complete, searchable
 7. **Installation simplicity** — One command or less
 8. **Demo-ability** — Can you show it off in 30 seconds?
 

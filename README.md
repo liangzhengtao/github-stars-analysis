@@ -10,7 +10,7 @@
 
 ## What Is This?
 
-A comprehensive, data-driven analysis of GitHub's most-starred repositories. We track star trends, identify growth patterns, and uncover what makes open-source projects go viral. All data comes from the GitHub API and is refreshed monthly.
+A complete, data-driven analysis of GitHub's most-starred repositories. We track star trends, identify growth patterns, and uncover what makes open-source projects go viral. All data comes from the GitHub API and is refreshed monthly.
 
 **[中文版本](#中文版本) | English**
 
