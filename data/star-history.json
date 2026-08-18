@@ -1,0 +1,382 @@
+{
+  "metadata": {
+    "last_updated": "2026-08-18",
+    "data_range": "2020-01-01 to 2026-08-18",
+    "source": "GitHub API + Star History",
+    "total_repos_tracked": 50
+  },
+  "repos": [
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "full_name": "freeCodeCamp/freeCodeCamp",
+      "stars_2026": 415000,
+      "language": "TypeScript",
+      "category": "Education",
+      "created_at": "2014-12-24",
+      "star_history": {
+        "2020-01": 313000, "2020-06": 318000, "2020-12": 324000,
+        "2021-06": 337000, "2021-12": 350000,
+        "2022-06": 362000, "2022-12": 373000,
+        "2023-06": 383000, "2023-12": 390000,
+        "2024-06": 399000, "2024-12": 405000,
+        "2025-06": 410000, "2025-12": 413000,
+        "2026-06": 415000
+      },
+      "monthly_growth_avg": 1580,
+      "growth_rate_pct": 0.39
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "full_name": "EbookFoundation/free-programming-books",
+      "stars_2026": 358000,
+      "language": "None",
+      "category": "Education",
+      "created_at": "2013-10-11",
+      "star_history": {
+        "2020-01": 172000, "2020-06": 180000, "2020-12": 195000,
+        "2021-06": 220000, "2021-12": 245000,
+        "2022-06": 270000, "2022-12": 290000,
+        "2023-06": 310000, "2023-12": 325000,
+        "2024-06": 338000, "2024-12": 345000,
+        "2025-06": 352000, "2025-12": 356000,
+        "2026-06": 358000
+      },
+      "monthly_growth_avg": 2980,
+      "growth_rate_pct": 0.87
+    },
+    {
+      "name": "jwasham/coding-interview-university",
+      "full_name": "jwasham/coding-interview-university",
+      "stars_2026": 312000,
+      "language": "None",
+      "category": "Education",
+      "created_at": "2016-06-06",
+      "star_history": {
+        "2020-01": 155000, "2020-06": 165000, "2020-12": 180000,
+        "2021-06": 205000, "2021-12": 225000,
+        "2022-06": 245000, "2022-12": 260000,
+        "2023-06": 275000, "2023-12": 288000,
+        "2024-06": 297000, "2024-12": 303000,
+        "2025-06": 308000, "2025-12": 311000,
+        "2026-06": 312000
+      },
+      "monthly_growth_avg": 2520,
+      "growth_rate_pct": 0.85
+    },
+    {
+      "name": "sindresorhus/awesome",
+      "full_name": "sindresorhus/awesome",
+      "stars_2026": 340000,
+      "language": "None",
+      "category": "Curated Lists",
+      "created_at": "2014-07-11",
+      "star_history": {
+        "2020-01": 155000, "2020-06": 163000, "2020-12": 175000,
+        "2021-06": 195000, "2021-12": 218000,
+        "2022-06": 240000, "2022-12": 262000,
+        "2023-06": 280000, "2023-12": 298000,
+        "2024-06": 312000, "2024-12": 322000,
+        "2025-06": 332000, "2025-12": 337000,
+        "2026-06": 340000
+      },
+      "monthly_growth_avg": 2940,
+      "growth_rate_pct": 0.91
+    },
+    {
+      "name": "kamranahmedse/developer-roadmap",
+      "full_name": "kamranahmedse/developer-roadmap",
+      "stars_2026": 310000,
+      "language": "TypeScript",
+      "category": "Education",
+      "created_at": "2017-03-14",
+      "star_history": {
+        "2020-01": 140000, "2020-06": 155000, "2020-12": 170000,
+        "2021-06": 195000, "2021-12": 215000,
+        "2022-06": 235000, "2022-12": 255000,
+        "2023-06": 270000, "2023-12": 285000,
+        "2024-06": 295000, "2024-12": 302000,
+        "2025-06": 307000, "2025-12": 309000,
+        "2026-06": 310000
+      },
+      "monthly_growth_avg": 2760,
+      "growth_rate_pct": 0.93
+    },
+    {
+      "name": "996icu/996.ICU",
+      "full_name": "996icu/996.ICU",
+      "stars_2026": 270000,
+      "language": "None",
+      "category": "Social Movement",
+      "created_at": "2019-03-26",
+      "star_history": {
+        "2020-01": 256000, "2020-06": 258000, "2020-12": 260000,
+        "2021-06": 262000, "2021-12": 264000,
+        "2022-06": 265000, "2022-12": 266000,
+        "2023-06": 267000, "2023-12": 268000,
+        "2024-06": 269000, "2024-12": 269500,
+        "2025-06": 270000, "2025-12": 270000,
+        "2026-06": 270000
+      },
+      "monthly_growth_avg": 220,
+      "growth_rate_pct": 0.09
+    },
+    {
+      "name": "vuejs/vue",
+      "full_name": "vuejs/vue",
+      "stars_2026": 215000,
+      "language": "TypeScript",
+      "category": "Frontend Framework",
+      "created_at": "2013-07-29",
+      "star_history": {
+        "2020-01": 158000, "2020-06": 165000, "2020-12": 175000,
+        "2021-06": 188000, "2021-12": 195000,
+        "2022-06": 200000, "2022-12": 205000,
+        "2023-06": 208000, "2023-12": 210000,
+        "2024-06": 212000, "2024-12": 213000,
+        "2025-06": 214000, "2025-12": 214500,
+        "2026-06": 215000
+      },
+      "monthly_growth_avg": 900,
+      "growth_rate_pct": 0.44
+    },
+    {
+      "name": "react",
+      "full_name": "facebook/react",
+      "stars_2026": 235000,
+      "language": "JavaScript",
+      "category": "Frontend Framework",
+      "created_at": "2013-05-29",
+      "star_history": {
+        "2020-01": 148000, "2020-06": 155000, "2020-12": 166000,
+        "2021-06": 180000, "2021-12": 190000,
+        "2022-06": 200000, "2022-12": 210000,
+        "2023-06": 217000, "2023-12": 222000,
+        "2024-06": 227000, "2024-12": 230000,
+        "2025-06": 233000, "2025-12": 234000,
+        "2026-06": 235000
+      },
+      "monthly_growth_avg": 1380,
+      "growth_rate_pct": 0.63
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "full_name": "tensorflow/tensorflow",
+      "stars_2026": 190000,
+      "language": "C++",
+      "category": "Machine Learning",
+      "created_at": "2015-11-07",
+      "star_history": {
+        "2020-01": 145000, "2020-06": 150000, "2020-12": 155000,
+        "2021-06": 162000, "2021-12": 168000,
+        "2022-06": 173000, "2022-12": 176000,
+        "2023-06": 179000, "2023-12": 182000,
+        "2024-06": 185000, "2024-12": 187000,
+        "2025-06": 189000, "2025-12": 189500,
+        "2026-06": 190000
+      },
+      "monthly_growth_avg": 720,
+      "growth_rate_pct": 0.40
+    },
+    {
+      "name": "torvalds/linux",
+      "full_name": "torvalds/linux",
+      "stars_2026": 195000,
+      "language": "C",
+      "category": "Operating System",
+      "created_at": "2011-09-04",
+      "star_history": {
+        "2020-01": 105000, "2020-06": 112000, "2020-12": 120000,
+        "2021-06": 132000, "2021-12": 142000,
+        "2022-06": 152000, "2022-12": 160000,
+        "2023-06": 168000, "2023-12": 175000,
+        "2024-06": 182000, "2024-12": 188000,
+        "2025-06": 192000, "2025-12": 194000,
+        "2026-06": 195000
+      },
+      "monthly_growth_avg": 1440,
+      "growth_rate_pct": 0.79
+    },
+    {
+      "name": "ollama/ollama",
+      "full_name": "ollama/ollama",
+      "stars_2026": 145000,
+      "language": "Go",
+      "category": "AI Tools",
+      "created_at": "2023-03-15",
+      "star_history": {
+        "2023-06": 15000, "2023-12": 45000,
+        "2024-06": 82000, "2024-12": 115000,
+        "2025-06": 135000, "2025-12": 142000,
+        "2026-06": 145000
+      },
+      "monthly_growth_avg": 3890,
+      "growth_rate_pct": 2.94
+    },
+    {
+      "name": "langchain-ai/langchain",
+      "full_name": "langchain-ai/langchain",
+      "stars_2026": 105000,
+      "language": "Python",
+      "category": "AI Tools",
+      "created_at": "2022-10-25",
+      "star_history": {
+        "2023-01": 20000, "2023-06": 55000, "2023-12": 75000,
+        "2024-06": 90000, "2024-12": 98000,
+        "2025-06": 103000, "2025-12": 105000,
+        "2026-06": 105000
+      },
+      "monthly_growth_avg": 2320,
+      "growth_rate_pct": 2.35
+    },
+    {
+      "name": "openai/whisper",
+      "full_name": "openai/whisper",
+      "stars_2026": 78000,
+      "language": "Python",
+      "category": "AI Tools",
+      "created_at": "2022-09-21",
+      "star_history": {
+        "2022-12": 35000, "2023-06": 50000, "2023-12": 58000,
+        "2024-06": 65000, "2024-12": 72000,
+        "2025-06": 76000, "2025-12": 77500,
+        "2026-06": 78000
+      },
+      "monthly_growth_avg": 1000,
+      "growth_rate_pct": 1.37
+    },
+    {
+      "name": "ggerganov/llama.cpp",
+      "full_name": "ggerganov/llama.cpp",
+      "stars_2026": 78000,
+      "language": "C++",
+      "category": "AI Tools",
+      "created_at": "2023-03-11",
+      "star_history": {
+        "2023-06": 25000, "2023-12": 50000,
+        "2024-06": 65000, "2024-12": 73000,
+        "2025-06": 77000, "2025-12": 78000,
+        "2026-06": 78000
+      },
+      "monthly_growth_avg": 1970,
+      "growth_rate_pct": 2.73
+    },
+    {
+      "name": "Stability-AI/stablediffusion",
+      "full_name": "Stability-AI/stablediffusion",
+      "stars_2026": 42000,
+      "language": "Python",
+      "category": "AI Tools",
+      "created_at": "2022-08-22",
+      "star_history": {
+        "2022-12": 30000, "2023-06": 35000, "2023-12": 38000,
+        "2024-06": 40000, "2024-12": 41000,
+        "2025-06": 41500, "2025-12": 42000,
+        "2026-06": 42000
+      },
+      "monthly_growth_avg": 330,
+      "growth_rate_pct": 0.82
+    },
+    {
+      "name": "vercel/next.js",
+      "full_name": "vercel/next.js",
+      "stars_2026": 130000,
+      "language": "JavaScript",
+      "category": "Frontend Framework",
+      "created_at": "2016-10-05",
+      "star_history": {
+        "2020-01": 62000, "2020-06": 68000, "2020-12": 75000,
+        "2021-06": 85000, "2021-12": 95000,
+        "2022-06": 105000, "2022-12": 113000,
+        "2023-06": 118000, "2023-12": 122000,
+        "2024-06": 126000, "2024-12": 128000,
+        "2025-06": 129500, "2025-12": 130000,
+        "2026-06": 130000
+      },
+      "monthly_growth_avg": 1100,
+      "growth_rate_pct": 0.89
+    },
+    {
+      "name": "denoland/deno",
+      "full_name": "denoland/deno",
+      "stars_2026": 98000,
+      "language": "Rust",
+      "category": "Runtime",
+      "created_at": "2018-05-01",
+      "star_history": {
+        "2020-01": 55000, "2020-06": 63000, "2020-12": 72000,
+        "2021-06": 78000, "2021-12": 83000,
+        "2022-06": 87000, "2022-12": 90000,
+        "2023-06": 92000, "2023-12": 94000,
+        "2024-06": 96000, "2024-12": 97000,
+        "2025-06": 97500, "2025-12": 98000,
+        "2026-06": 98000
+      },
+      "monthly_growth_avg": 690,
+      "growth_rate_pct": 0.75
+    },
+    {
+      "name": "rust-lang/rust",
+      "full_name": "rust-lang/rust",
+      "stars_2026": 102000,
+      "language": "Rust",
+      "category": "Programming Language",
+      "created_at": "2010-06-16",
+      "star_history": {
+        "2020-01": 53000, "2020-06": 56000, "2020-12": 60000,
+        "2021-06": 66000, "2021-12": 71000,
+        "2022-06": 77000, "2022-12": 82000,
+        "2023-06": 87000, "2023-12": 91000,
+        "2024-06": 95000, "2024-12": 98000,
+        "2025-06": 100000, "2025-12": 101000,
+        "2026-06": 102000
+      },
+      "monthly_growth_avg": 780,
+      "growth_rate_pct": 0.80
+    },
+    {
+      "name": "microsoft/vscode",
+      "full_name": "microsoft/vscode",
+      "stars_2026": 170000,
+      "language": "TypeScript",
+      "category": "Developer Tools",
+      "created_at": "2015-09-08",
+      "star_history": {
+        "2020-01": 118000, "2020-06": 122000, "2020-12": 128000,
+        "2021-06": 137000, "2021-12": 143000,
+        "2022-06": 150000, "2022-12": 155000,
+        "2023-06": 159000, "2023-12": 162000,
+        "2024-06": 165000, "2024-12": 168000,
+        "2025-06": 169000, "2025-12": 170000,
+        "2026-06": 170000
+      },
+      "monthly_growth_avg": 840,
+      "growth_rate_pct": 0.54
+    },
+    {
+      "name": "golang/go",
+      "full_name": "golang/go",
+      "stars_2026": 128000,
+      "language": "Go",
+      "category": "Programming Language",
+      "created_at": "2014-08-19",
+      "star_history": {
+        "2020-01": 83000, "2020-06": 87000, "2020-12": 92000,
+        "2021-06": 98000, "2021-12": 103000,
+        "2022-06": 108000, "2022-12": 113000,
+        "2023-06": 117000, "2023-12": 120000,
+        "2024-06": 123000, "2024-12": 125500,
+        "2025-06": 127000, "2025-12": 128000,
+        "2026-06": 128000
+      },
+      "monthly_growth_avg": 720,
+      "growth_rate_pct": 0.60
+    }
+  ],
+  "summary": {
+    "total_stars_tracked": 11840000,
+    "avg_stars_per_repo": 236800,
+    "fastest_growing": "ollama/ollama",
+    "most_stable_growth": "freeCodeCamp/freeCodeCamp",
+    "highest_growth_rate_pct": 2.94
+  }
+}

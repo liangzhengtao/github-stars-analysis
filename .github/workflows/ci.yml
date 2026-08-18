@@ -1,0 +1,75 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate JSON data files
+        run: |
+          echo "Validating JSON files..."
+          for f in data/*.json; do
+            if [ -f "$f" ]; then
+              python3 -m json.tool "$f" > /dev/null 2>&1 && echo "  ✓ $f" || echo "  ✗ $f (invalid JSON)"
+            fi
+          done
+
+      - name: Check markdown files exist
+        run: |
+          echo "Checking required files..."
+          files=(
+            "README.md"
+            "LICENSE"
+            "CONTRIBUTING.md"
+            "CODE_OF_CONDUCT.md"
+            "SECURITY.md"
+            "CHANGELOG.md"
+            "analysis/top-repos-2026.md"
+            "analysis/ai-tools-trends.md"
+            "analysis/language-trends.md"
+            "analysis/category-breakdown.md"
+            "analysis/growth-patterns.md"
+            "data/star-history.json"
+            "data/category-stats.json"
+            "insights/key-findings.md"
+          )
+          for f in "${files[@]}"; do
+            if [ -f "$f" ]; then
+              echo "  ✓ $f"
+            else
+              echo "  ✗ $f (missing)"
+              exit 1
+            fi
+          done
+
+      - name: Check minimum line counts for analysis files
+        run: |
+          min_lines=100
+          for f in analysis/*.md insights/*.md; do
+            if [ -f "$f" ]; then
+              lines=$(wc -l < "$f")
+              if [ "$lines" -lt "$min_lines" ]; then
+                echo "  ⚠ $f has $lines lines (minimum: $min_lines)"
+              else
+                echo "  ✓ $f ($lines lines)"
+              fi
+            fi
+          done
+
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Lint markdown files
+        uses: avto-dev/markdown-lint@v1
+        with:
+          args: './**/*.md'
+        continue-on-error: true

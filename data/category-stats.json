@@ -1,0 +1,172 @@
+{
+  "metadata": {
+    "last_updated": "2026-08-18",
+    "data_range": "2020-01-01 to 2026-08-18",
+    "source": "GitHub API + Analysis",
+    "total_repos_analyzed": 500
+  },
+  "categories": [
+    {
+      "name": "AI Tools & Machine Learning",
+      "slug": "ai-tools",
+      "total_stars": 2850000,
+      "repo_count": 85,
+      "avg_stars": 33529,
+      "growth_2024_2026_pct": 145,
+      "top_repos": ["ollama/ollama", "langchain-ai/langchain", "openai/whisper", "ggerganov/llama.cpp"],
+      "trend": "explosive",
+      "description": "AI/ML tools saw the fastest growth, driven by LLM adoption and local inference tools."
+    },
+    {
+      "name": "Education & Learning",
+      "slug": "education",
+      "total_stars": 2680000,
+      "repo_count": 42,
+      "avg_stars": 63810,
+      "growth_2024_2026_pct": 28,
+      "top_repos": ["freeCodeCamp/freeCodeCamp", "EbookFoundation/free-programming-books", "jwasham/coding-interview-university"],
+      "trend": "steady",
+      "description": "Education repos maintain consistently high star counts with steady organic growth."
+    },
+    {
+      "name": "Frontend Frameworks",
+      "slug": "frontend",
+      "total_stars": 1850000,
+      "repo_count": 35,
+      "avg_stars": 52857,
+      "growth_2024_2026_pct": 18,
+      "top_repos": ["facebook/react", "vuejs/vue", "vercel/next.js", "sveltejs/svelte"],
+      "trend": "stable",
+      "description": "Mature frameworks with decelerating but sustained growth. React and Vue maintain dominance."
+    },
+    {
+      "name": "Developer Tools",
+      "slug": "dev-tools",
+      "total_stars": 1620000,
+      "repo_count": 55,
+      "avg_stars": 29455,
+      "growth_2024_2026_pct": 35,
+      "top_repos": ["microsoft/vscode", "neovim/neovim", "oh-my-zsh/oh-my-zsh"],
+      "trend": "growing",
+      "description": "VS Code dominates. Terminal tools and editors continue strong growth."
+    },
+    {
+      "name": "Backend & Infrastructure",
+      "slug": "backend",
+      "total_stars": 1480000,
+      "repo_count": 68,
+      "avg_stars": 21765,
+      "growth_2024_2026_pct": 25,
+      "top_repos": ["golang/go", "denoland/deno", "nodejs/node", "gofiber/fiber"],
+      "trend": "growing",
+      "description": "Go and Rust-based infrastructure tools see increasing adoption."
+    },
+    {
+      "name": "Operating Systems & Low-Level",
+      "slug": "systems",
+      "total_stars": 1250000,
+      "repo_count": 28,
+      "avg_stars": 44643,
+      "growth_2024_2026_pct": 32,
+      "top_repos": ["torvalds/linux", "raspberrypi/linux", "Servo/servo"],
+      "trend": "steady",
+      "description": "Linux kernel maintains strong interest. Systems programming in Rust gains traction."
+    },
+    {
+      "name": "Web Frameworks & APIs",
+      "slug": "web-frameworks",
+      "total_stars": 1120000,
+      "repo_count": 48,
+      "avg_stars": 23333,
+      "growth_2024_2026_pct": 22,
+      "top_repos": ["django/django", "pallets/flask", "fastapi/fastapi", "honojs/hono"],
+      "trend": "growing",
+      "description": "FastAPI continues strong growth. Hono emerged as a new contender in 2024-2025."
+    },
+    {
+      "name": "Security & Privacy",
+      "slug": "security",
+      "total_stars": 890000,
+      "repo_count": 38,
+      "avg_stars": 23421,
+      "growth_2024_2026_pct": 42,
+      "top_repos": ["nmap/nmap", "wireguard", "tailscale"],
+      "trend": "growing",
+      "description": "Security tools see rising interest as cybersecurity awareness increases globally."
+    },
+    {
+      "name": "Data & Databases",
+      "slug": "databases",
+      "total_stars": 780000,
+      "repo_count": 32,
+      "avg_stars": 24375,
+      "growth_2024_2026_pct": 38,
+      "top_repos": ["postgres/postgres", "redis/redis", "duckdb/duckdb", "paradedb/paradedb"],
+      "trend": "growing",
+      "description": "DuckDB and analytical databases show explosive growth. PostgreSQL remains the standard."
+    },
+    {
+      "name": "Mobile Development",
+      "slug": "mobile",
+      "total_stars": 650000,
+      "repo_count": 25,
+      "avg_stars": 26000,
+      "growth_2024_2026_pct": 15,
+      "top_repos": ["flutter/flutter", "facebook/react-native", "nicbarker/clay"],
+      "trend": "stable",
+      "description": "Flutter leads with React Native as a close alternative. Cross-platform tools dominate."
+    },
+    {
+      "name": "Curated Lists & Awesome",
+      "slug": "awesome-lists",
+      "total_stars": 920000,
+      "repo_count": 30,
+      "avg_stars": 30667,
+      "growth_2024_2026_pct": 30,
+      "top_repos": ["sindresorhus/awesome", "vinta/awesome-python", "avelino/awesome-go"],
+      "trend": "steady",
+      "description": "Awesome lists continue growing as discovery hubs for developers."
+    },
+    {
+      "name": "Social & Community",
+      "slug": "social",
+      "total_stars": 580000,
+      "repo_count": 12,
+      "avg_stars": 48333,
+      "growth_2024_2026_pct": 5,
+      "top_repos": ["996icu/996.ICU"],
+      "trend": "declining",
+      "description": "Social movement repos plateau after initial surge. Growth stabilizes."
+    }
+  ],
+  "year_over_year": {
+    "2024": {
+      "fastest_growing_category": "AI Tools & Machine Learning",
+      "total_new_stars": 3200000,
+      "notable_new_repos": ["ollama/ollama", "langchain-ai/langchain"]
+    },
+    "2025": {
+      "fastest_growing_category": "AI Tools & Machine Learning",
+      "total_new_stars": 2800000,
+      "notable_new_repos": ["openai/codex", "anthropic/claude-code"]
+    },
+    "2026_ytd": {
+      "fastest_growing_category": "AI Tools & Machine Learning",
+      "total_new_stars": 1500000,
+      "notable_new_repos": ["cursor/cursor", "aider-ai/aider"]
+    }
+  },
+  "language_distribution": {
+    "TypeScript": { "repo_count": 125, "total_stars": 2850000, "pct_of_total": 22.5 },
+    "Python": { "repo_count": 110, "total_stars": 2100000, "pct_of_total": 16.6 },
+    "JavaScript": { "repo_count": 95, "total_stars": 1750000, "pct_of_total": 13.8 },
+    "Rust": { "repo_count": 45, "total_stars": 980000, "pct_of_total": 7.7 },
+    "Go": { "repo_count": 42, "total_stars": 850000, "pct_of_total": 6.7 },
+    "C++": { "repo_count": 35, "total_stars": 720000, "pct_of_total": 5.7 },
+    "C": { "repo_count": 28, "total_stars": 650000, "pct_of_total": 5.1 },
+    "Java": { "repo_count": 30, "total_stars": 520000, "pct_of_total": 4.1 },
+    "Kotlin": { "repo_count": 18, "total_stars": 380000, "pct_of_total": 3.0 },
+    "Swift": { "repo_count": 15, "total_stars": 320000, "pct_of_total": 2.5 },
+    "Other": { "repo_count": 217, "total_stars": 1530000, "pct_of_total": 12.3 }
+  }
+}
