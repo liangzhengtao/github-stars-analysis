@@ -1,3 +1,5 @@
+[中文版](README.zh.md)
+
 # GitHub Stars Analysis
 
 > **Data-driven analysis of GitHub's top repositories. Star trends, growth patterns, and what makes repos go viral.**
@@ -11,8 +13,6 @@
 ## What Is This?
 
 A complete, data-driven analysis of GitHub's most-starred repositories. We track star trends, identify growth patterns, and uncover what makes open-source projects go viral. All data comes from the GitHub API and is refreshed monthly.
-
-**[中文版本](#中文版本) | English**
 
 ---
 
@@ -82,7 +82,8 @@ Rust shows **+55% growth** — the highest among established languages. Tools li
 
 ```
 github-stars-analysis/
-├── README.md                 # This file
+├── README.md
+├── README.zh.md
 ├── LICENSE                   # MIT License
 ├── CONTRIBUTING.md           # How to contribute
 ├── CODE_OF_CONDUCT.md        # Community guidelines
@@ -155,66 +156,3 @@ We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
 
 **Author**: [liangzhengtao](https://github.com/liangzhengtao)
-
----
-
-## 中文版本
-
-### GitHub星标分析
-
-> **数据驱动的GitHub顶级仓库分析。星标趋势、增长模式，以及什么让仓库走红。**
-
-### 这是什么？
-
-对GitHub最受星标仓库的全面数据驱动分析。我们追踪星标趋势、识别增长模式、揭示开源项目走红的原因。所有数据来自GitHub API，每月更新。
-
-### 核心数据（2026年8月）
-
-| 指标 | 数值 |
-|------|------|
-| 分析仓库数 | 500+ |
-| 追踪总星标 | 1180万+ |
-| 类别数 | 12 |
-| 数据范围 | 2020-2026 |
-| 最后更新 | 2026年8月18日 |
-
-### 主要发现
-
-1. **AI工具是最大的颠覆** — AI/ML仓库从2022年前20名零存在增长到2026年的5个。
-2. **教育内容为王** — 教育仓库占据前10名中的6席。
-3. **TypeScript赢得语言战争** — 2023年超越JavaScript，现拥有285万总星标。
-4. **"用Rust重写"是真实的** — Rust增长55%，是成熟语言中最高的。
-
-### 2027年预测
-
-| 预测 | 置信度 |
-|------|--------|
-| AI工具将超越教育成为第一大类别 | 85% |
-| Ollama将达到20万星标 | 75% |
-| AI编码工具将进入前30 | 80% |
-| Rust将超越Go的总星标 | 70% |
-| TypeScript将达350万+总星标 | 90% |
-
-### 分析文档
-
-| 文档 | 描述 |
-|------|------|
-| [2026年前50名仓库](analysis/top-repos-2026.md) | 50个最受星标仓库的详细分析 |
-| [AI工具趋势](analysis/ai-tools-trends.md) | AI工具如何爆发及未来趋势 |
-| [语言趋势](analysis/language-trends.md) | 编程语言按星标数的流行度 |
-| [类别分析](analysis/category-breakdown.md) | 按仓库类别组织的星标分析 |
-| [增长模式](analysis/growth-patterns.md) | 让仓库走红的7种模式 |
-| [关键发现](insights/key-findings.md) | 10个发现 + 10个2027年预测 |
-
-### 数据文件
-
-| 文件 | 描述 |
-|------|------|
-| [star-history.json](data/star-history.json) | 前20个仓库的星标历史（2020-2026） |
-| [category-stats.json](data/category-stats.json) | 12个仓库类别的统计数据 |
-
-### 许可证
-
-本项目采用MIT许可证，详见 [LICENSE](LICENSE)。
-
-**作者**：[liangzhengtao](https://github.com/liangzhengtao)
